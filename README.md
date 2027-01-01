@@ -54,7 +54,7 @@ I believe curiosity matters more than recognition. Too much attention can make a
 <details>
 <summary><sub>Where these come from</sub></summary>
 
-- **Languages** (JavaScript, CSS, HTML): GitHub's language statistics for my 3 original public repos (forks left out).
+- **Languages** (JavaScript, CSS, HTML): GitHub's language statistics for my 2 original public repos (forks left out).
 - **React**: Porto-2026 README.
 - **Next.js**: SMKWEB and webProduct READMEs.
 - **Three.js**: Porto-2026 README.
@@ -73,15 +73,6 @@ I believe curiosity matters more than recognition. Too much attention can make a
 </picture>
 </p>
 
-<p align="center">
-<a href="https://github.com/dafayudaalpazri/ABBY-WELCOME">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbits/abby-welcome-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/orbits/abby-welcome-light.svg">
-  <img alt="ABBY-WELCOME Updated Dec 2026." src="./assets/orbits/abby-welcome-light.svg" width="100%">
-</picture>
-</a>
-</p>
 <p align="center">
 <a href="https://github.com/dafayudaalpazri/SMKWEB">
 <picture>
@@ -115,17 +106,17 @@ I believe curiosity matters more than recognition. Too much attention can make a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry/telemetry-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry/telemetry-light.svg">
-  <img alt="Telemetry, 1 Jan 2026 to 31 Dec 2026: 9 contributions on 3 active days. Longest streak 2 days. Biggest day 5 on 20 Nov 2026. 5 public repos, on GitHub since 2021." src="./assets/telemetry/telemetry-light.svg" width="100%">
+  <img alt="Telemetry, 2 Jan 2026 to 1 Jan 2027: 8 contributions on 2 active days. Longest streak 2 days. Biggest day 5 on 20 Nov 2026. 4 public repos, on GitHub since 2021." src="./assets/telemetry/telemetry-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the telemetry</sub></summary>
 
-- **The ring** is the last 365 days (1 Jan 2026 to 31 Dec 2026), one tick per day, clockwise from the top. Gold spikes are days with public contributions; the longer the spike, the busier the day.
+- **The ring** is the last 365 days (2 Jan 2026 to 1 Jan 2027), one tick per day, clockwise from the top. Gold spikes are days with public contributions; the longer the spike, the busier the day.
 - **Counters** are counted from the same calendar: active days, the longest run of consecutive active days, the busiest day, month and weekday, public repos, and the year the account was created.
 - **Languages** are the share of code by size in each original public repo, averaged so that every repo counts the same.
-- **Kept current.** A GitHub Action checks the public data every day and redraws the images whenever something here changes; nothing is typed in by hand. Data as of 2026-12-31.
+- **Kept current.** A GitHub Action checks the public data every day and redraws the images whenever something here changes; nothing is typed in by hand. Data as of 2027-01-01.
 
 </details>
 
@@ -137,4 +128,4 @@ I believe curiosity matters more than recognition. Too much attention can make a
 </picture>
 </p>
 
-<p align="center"><sub>Original artwork, drawn as SVG by the generator in <a href="./generator">/generator</a> from public GitHub data (last update 2026-12-31). Motion stops if your system asks for reduced motion.</sub></p>
+<p align="center"><sub>Original artwork, drawn as SVG by the generator in <a href="./generator">/generator</a> from public GitHub data (last update 2027-01-01). Motion stops if your system asks for reduced motion.</sub></p>
